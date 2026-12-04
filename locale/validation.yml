@@ -53,6 +53,8 @@ validation:
   exists: 'Zvolené :attribute není platné.'
   extensions: 'Pole :attribute musí mít jednu z těchto přípon: :values.'
   file: 'Pole :attribute musí být soubor.'
+  file_too_large: 'Pole :attribute je příliš velké.'
+  file_upload_failed: 'Pole :attribute se nepodařilo nahrát.'
   filled: 'Pole :attribute musí mít hodnotu.'
   gt:
     array: 'Pole :attribute musí obsahovat více než :value položek.'
